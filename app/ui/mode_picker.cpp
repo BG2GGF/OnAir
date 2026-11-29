@@ -195,7 +195,7 @@ void modePicker(App& a) {
         for (int i = 0; i < kNumModes; i++) {
             const ModeDef& m = kModes[i];
             auto z = [](const char* t) { return std::string(t ? t : ""); };
-            baseText[i] = lower(z(m.name) + " " + z(m.sub) + " " + (m.sub ? z(tr(m.sub)) : std::string()) + " " + z(m.blurb) + " " + z(m.keys) + " " + z(kGroupNames[m.group]) + " " + squash(z(m.name) + z(m.sub)));   // "adsb" finds "ADS-B"
+            baseText[i] = lower(z(m.name) + " " + z(m.sub) + " " + (m.sub ? z(tr(m.sub)) : std::string()) + " " + z(m.blurb) + " " + z(tr(m.blurb)) + " " + z(m.keys) + " " + z(kGroupNames[m.group]) + " " + squash(z(m.name) + z(m.sub)));   // "adsb" finds "ADS-B"
         }
         baseN = kNumModes;
     }
