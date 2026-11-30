@@ -11260,3 +11260,17 @@ HF MONITORING	HF 频段监测
 RECEIVERS & ANALYSERS	接收机与分析仪
 METERS	测量仪表
 INTERFERENCE HUNTING	干扰查找
+Per system, set the parameters you want or leave them on Any. The list beside them shows the modes that carry the bitrate within the bandwidth at the C/N, the best first: the smallest bandwidth, then the most C/N margin. Satellite modes have a free symbol rate: their bandwidth is what the bitrate needs, their capacity what the whole bandwidth would carry. The thresholds are the ideal AWGN values of the standards (no implementation margin, phase noise or multipath): keep a few dB in hand. The DVB-T2 bitrate is the ideal cell capacity (P1/P2 symbols and signalling not deducted), so the real one is a few percent lower. DVB-T2 has a Profile: T2-Lite (EN 302 755 annex I, for simple mobile receivers) carries at most 4 Mbit/s a programme and adds the code rates 1/3 and 2/5, which have no C/N figure in the standards and are therefore never proposed.	按制式分别设置所需参数，也可以保留为“任意”。旁边的列表会按优先级显示能够在指定带宽和 C/N 条件下承载目标码率的调制方式：优先列出所需带宽最小、C/N 余量最大的方式。卫星制式的符号率可以自由设置：所需带宽取决于目标码率，而整段带宽所能承载的码率则是其容量。门限采用各标准在理想 AWGN 信道下的数值，未计入实现损耗、相位噪声或多径影响，因此实际使用时应预留数 dB 余量。DVB-T2 显示的是理想单元容量，尚未扣除 P1/P2 符号和信令开销，实际码率会低几个百分点。DVB-T2 还提供 T2-Lite 配置（EN 302 755 附录 I，面向简易移动接收机）：单个节目最高 4 Mbit/s，并增加 1/3 和 2/5 两种码率；由于标准未给出这两种码率的 C/N 门限，程序不会推荐它们。
+T2-Lite does not allow these parameters (EN 302 755 annex I): no 1K or 32K FFT, no PP8, 16 200-bit FEC frames only, no code rate 4/5 or 5/6, no 256-QAM with 2/3 or 3/4.	T2-Lite 不支持这些参数（EN 302 755 附录 I）：不支持 1K 或 32K FFT、PP8；仅支持 16 个 200 位 FEC 帧；不支持 4/5 或 5/6 编码率，也不支持编码率为 2/3 或 3/4 的 256-QAM。
+The modes that would carry it have no C/N figure in the standards (T2-Lite code rates 1/3 and 2/5: TS 102 831 tables 44 and 45 start at 1/2), so they are not proposed.	能够承载该码率的调制方式在标准中没有给出 C/N 门限（T2-Lite 的 1/3 和 2/5 编码率：TS 102 831 表 44 和表 45 均从 1/2 开始），因此不会列为推荐选项。
+T2-Lite carries at most 4 Mbit/s for a programme (EN 302 755 annex I.10): lower the bitrate, or choose T2-Base.	T2-Lite 单个节目最高承载 4 Mbit/s（EN 302 755 附录 I.10）：请降低码率，或改用 T2-Base。
+A code rate of T2-Lite only (EN 302 755 annex I, table I.1): set the profile to T2-Lite or Any.	此编码率仅适用于 T2-Lite（EN 302 755 附录 I，表 I.1）：请将配置文件设为 T2-Lite 或“任意”。
+T2-Lite carries at most	T2-Lite 最高承载
+Enjoying OnAir? A star on GitHub helps others find it. Thank you!	喜欢 OnAir 吗？在 GitHub 上点个 Star，可以让更多人发现它。谢谢！
+Star on GitHub	在 GitHub 上点 Star
+Maybe later	以后再说
+Don't ask again	不再询问
+Spectrum detail: normal	频谱细节：普通
+Spectrum detail: fine	频谱细节：精细
+Spectrum detail: finest	频谱细节：最精细
+How finely the narrowband spectrum and waterfall are resolved: fine has half the bin width of normal, finest a quarter, so CW and digital carriers stand out and close stations separate. Costs a little more CPU, and the lock restarts when you change it.	设置窄带频谱和瀑布图的分辨率：“精细”的频点宽度是“普通”的一半，“最精细”则为四分之一，便于观察 CW 和数字载波，也更容易分辨相邻电台。分辨率越高，CPU 占用略有增加；更改此项后接收锁定会重新启动。
