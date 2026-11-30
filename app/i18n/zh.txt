@@ -11302,3 +11302,6 @@ A PNG of what the spectrum and waterfall show now, with frequency, mode, time an
 Copy caption	复制图片说明
 Copied: paste it with the picture	已复制：可将其与图片一起粘贴
 Nothing to save: no waterfall yet	没有可保存的内容：瀑布图尚未生成
+Clean (default), Current or Compact.	简洁（默认）、当前字体或紧凑
+DAB picture	DAB 图片
+Double-click: the picture in a window of its own	双击可在独立窗口中查看图片
