@@ -11295,3 +11295,10 @@ Three falling tones when a tracked satellite pass ends. Off by default.	跟踪�
 Sound cue volume (%)	提示音音量（%）
 How loud the cue tones are, as a share of the program volume.	提示音音量相对于程序音量的百分比。
 Put back	放回原位
+Snapshot of the spectrum and waterfall	频谱和瀑布图快照
+Place (optional, shown in the caption)	地点（可选，会显示在图片说明中）
+Save snapshot...	保存快照...
+A PNG of what the spectrum and waterfall show now, with frequency, mode, time and the OnAir version in a caption.	将当前频谱和瀑布图保存为 PNG 图片，并在图片说明中附上频率、模式、时间和 OnAir 版本。
+Copy caption	复制图片说明
+Copied: paste it with the picture	已复制：可将其与图片一起粘贴
+Nothing to save: no waterfall yet	没有可保存的内容：瀑布图尚未生成
