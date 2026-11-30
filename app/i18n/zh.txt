@@ -11235,3 +11235,28 @@ SDR stream glitch detector, for debugging a radio link or a driver: dropped and 
 Satellite, IP	卫星 IP 数据接收
 MUSE, 16:9 picture	MUSE 模拟高清电视，16:9 画面
 China, mobile TV	中国移动多媒体广播（CMMB）
+AIRCRAFT DATALINKS	航空数据链
+NAVAIDS & RADAR	导航台与雷达
+DRONES & LIGHT AVIATION	无人机与轻型航空
+NAVIGATION	导航
+MOBILE & DATA SATELLITES	移动通信与数据卫星
+CUBESATS & SMALL SATS	立方星与微小卫星
+RESCUE & TRACKING	搜救与目标跟踪
+WEATHER SATS - LOW RATE	气象卫星（低速率）
+WEATHER SATS - HIGH RATE	气象卫星（高速率）
+WEATHER & SONDES	气象与探空仪
+SCIENCE & SENSING	科学观测与传感
+SMART DEVICES & RFID	智能设备与 RFID
+MESH & LORA	Mesh 网络与 LoRa
+RADIO CONTROL & DRONES	无线电遥控与无人机
+WIRELESS NETWORKS	无线网络
+VEHICLES & ROADS	车辆与道路
+AMATEUR - WEAK SIGNAL	业余无线电：弱信号
+AMATEUR - TEXT MODES	业余无线电：文本模式
+AMATEUR - IMAGES & DATA	业余无线电：图像与数据
+HF DATA	HF 数据通信
+HF TELEGRAPH & FSK	HF 电报与 FSK
+HF MONITORING	HF 频段监测
+RECEIVERS & ANALYSERS	接收机与分析仪
+METERS	测量仪表
+INTERFERENCE HUNTING	干扰查找
