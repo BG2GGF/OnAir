@@ -11274,3 +11274,5 @@ Spectrum detail: normal	频谱细节：普通
 Spectrum detail: fine	频谱细节：精细
 Spectrum detail: finest	频谱细节：最精细
 How finely the narrowband spectrum and waterfall are resolved: fine has half the bin width of normal, finest a quarter, so CW and digital carriers stand out and close stations separate. Costs a little more CPU, and the lock restarts when you change it.	设置窄带频谱和瀑布图的分辨率：“精细”的频点宽度是“普通”的一半，“最精细”则为四分之一，便于观察 CW 和数字载波，也更容易分辨相邻电台。分辨率越高，CPU 占用略有增加；更改此项后接收锁定会重新启动。
+Star reminder	Star 提醒
+Now and then a small card asks if you would star OnAir on GitHub. Off: it never shows. Nothing is sent anywhere.	程序偶尔会显示一张小卡片，询问你是否愿意在 GitHub 上为 OnAir 点 Star。关闭此选项后不再显示。不会向外发送任何信息。
