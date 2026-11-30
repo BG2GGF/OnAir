@@ -11276,3 +11276,22 @@ Spectrum detail: finest	频谱细节：最精细
 How finely the narrowband spectrum and waterfall are resolved: fine has half the bin width of normal, finest a quarter, so CW and digital carriers stand out and close stations separate. Costs a little more CPU, and the lock restarts when you change it.	设置窄带频谱和瀑布图的分辨率：“精细”的频点宽度是“普通”的一半，“最精细”则为四分之一，便于观察 CW 和数字载波，也更容易分辨相邻电台。分辨率越高，CPU 占用略有增加；更改此项后接收锁定会重新启动。
 Star reminder	Star 提醒
 Now and then a small card asks if you would star OnAir on GitHub. Off: it never shows. Nothing is sent anywhere.	程序偶尔会显示一张小卡片，询问你是否愿意在 GitHub 上为 OnAir 点 Star。关闭此选项后不再显示。不会向外发送任何信息。
+Unknown language	未知语言
+Teletext subtitles	图文电视字幕
+DVB subtitles	DVB 字幕
+hearing impaired	听障人士字幕
+Teletext subtitles (page 888)	图文电视字幕（第 888 页）
+subtitles##subson	字幕
+Subtitles over the picture (S in the pop-out window)	在画面上叠加字幕（弹出窗口中按 S）
+Subtitle language, or Off (L in the pop-out window)	字幕语言，或关闭（弹出窗口中按 L）
+Sound cue: locked	提示音：已锁定
+A short rising tone when a decoder locks. Off by default. Follows Mute and quiet hours.	解码器锁定时播放一声短促的上扬音。默认关闭，并遵循静音和安静时段设置。
+Sound cue: lost lock	提示音：失去锁定
+A short falling tone when a decoder that was locked loses lock. Off by default.	已锁定的解码器失去锁定时播放一声短促的下降音。默认关闭。
+Sound cue: signal found	提示音：发现信号
+Two short high beeps when the scanner finds a signal. Off by default.	扫描器发现信号时播放两声短促的高音提示。默认关闭。
+Sound cue: pass ended	提示音：过境结束
+Three falling tones when a tracked satellite pass ends. Off by default.	跟踪的卫星过境结束时播放三声逐渐降低的提示音。默认关闭。
+Sound cue volume (%)	提示音音量（%）
+How loud the cue tones are, as a share of the program volume.	提示音音量相对于程序音量的百分比。
+Put back	放回原位
