@@ -6,25 +6,39 @@
 -	-
 1 kHz test tone	1 kHz 测试音
 8 MHz	8 MHz
+AM broadcast on medium wave and shortwave (the general receiver in AM, with MW and SW presets)	中波和短波 AM 广播接收，使用通用接收机中的 MW/SW 频段预设。
+AM broadcast: medium wave 531 - 1602 kHz and the shortwave broadcast bands, in the general receiver (AM mode)	通用 AM 接收模式，用于收听中波（MW）和短波（SW）广播；常见中波广播频率约为 531–1602 kHz。可配合短波广播时刻表及宽带采集中的多信号搜索工具使用。
+AM stereo, C-QUAM (Motorola) on medium wave: the 25 Hz pilot found, left and right from the phase of the carrier, a stereo / mono indicator and the audio on the sound card; plain AM stations play as mono	中波 C-QUAM（Motorola）AM 立体声：检测 25 Hz 导频，根据载波相位恢复左右声道，并显示立体声/单声道状态；普通 AM 电台以单声道播放。
+AM stereo: C-QUAM on medium wave, stereo found by its 25 Hz pilot	AM 立体声：中波 C-QUAM 解码，通过 25 Hz 导频识别立体声。
 Are you sure? This clears all previous data and cannot be undone.	确定吗？这将清除所有先前的数据，且无法撤销。
 Audio file	音频文件
 Audio input	音频输入
 Baud	波特率
 Browse…	浏览…
 Carrier tune	载波调谐
+CDR (China Digital Radio) OFDM digital radio in the FM band	CDR（中国数字广播）：FM 波段的 OFDM 数字广播。
+CDR: China's digital radio in the FM band	CDR（中国数字广播）：解调 OFDM 多路复用信号，读取网络和服务信息，并列出音频及数据业务。DRA+ 音频播放需要自行安装可选解码组件；服务信息和信号数据不依赖该组件。电子节目指南、分层调制和不等差错保护目前尚未解码。
 Clear all	全部清除
 Clears all previous data: the decoded lists of every mode (aircraft, ships, messages, pictures and so on), on every open receiver. The saved copy on disk is emptied too.	清除所有先前的数据：每个已打开接收机上所有模式的解码列表（飞机、船舶、消息、图片等）。磁盘上的已保存副本也会被清空。
 Comment	备注
 CQ	CQ
+DAB / DAB+ digital radio, Band III channels 5A to 13F	DAB / DAB+ 数字广播，Band III（5A–13F 频道）。
+DAB and DAB+ digital radio	DAB / DAB+ 数字广播：解调 OFDM 传输帧并读取 FIC 与 ensemble 信息，列出音频和数据服务；支持 DAB（MPEG Audio Layer II）及 DAB+（HE-AAC）音频播放、DLS 滚动文字、MOT 幻灯片、Journaline、节目指南、公告切换和备用频率跟随。
 DATV (DVB-S/S2 file)	DATV（DVB-S/S2 文件）
 Default input	默认输入
 Destination	目的地
 Device ID	设备 ID
 Dial frequency the decoder should assume (the sound card is not tuned)	解码器应假定的刻度频率（声卡不会调谐）
+DRM digital radio: DRM30 below 30 MHz, DRM+ in the VHF bands	DRM 数字广播接收：DRM30 用于 30 MHz 以下的中波和短波，DRM+ 用于 VHF 频段。可识别信道参数、列出音频与数据服务，并解码音频、文本消息、MOT 幻灯片、广播网站文本和 Journaline；可读取广播时刻表及备用频率。EPG/TPEG 等部分数据仅显示或统计，层级映射等功能尚未解码；部分 xHE-AAC 节目需要自行安装可选解码库。
+DRM30 and DRM+ digital radio (shortwave, medium wave, VHF)	DRM30 短波/中波与 DRM+ VHF 数字广播。
 DVB standard	DVB 标准
 File	文件
+FM broadcast radio (87.5 - 108 MHz), stereo and RDS	FM 调频广播（87.5–108 MHz），支持立体声和 RDS。
+FM broadcast radio with stereo and RDS	FM 广播接收：解调立体声音频，并解码 RDS（欧洲）/RBDS（北美）的台名、节目类型、广播文字和交通标志；支持频段扫描、电台收藏、多径检测与均衡、去加重、静噪及音调调节。
 Free text	自由文本
 Gain controls apply to radios only (not to a recording, a sound card, or the synthetic signal)	增益控制只对电台有效（不用于录音、声卡或合成信号）
+HD Radio (NRSC-5) digital sidebands of FM and AM stations (USA)	HD Radio（NRSC-5）：美国 AM/FM 广播的数字边带信号。
+HD Radio: the digital part of hybrid FM and AM stations	HD Radio 数字广播：接收 AM/FM 模拟与数字混合广播，显示 HD 子频道、台呼、节目名称和艺术家信息、专辑封面及 AAS 数据业务；部分交通、天气和图像内容也可显示。HD 音频需要自行安装 HDC 解码库，OnAir 不附带该组件。
 I/Q stereo	I/Q 立体声
 Input device	输入设备
 Latitude	纬度
