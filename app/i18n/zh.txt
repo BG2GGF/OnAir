@@ -6,11 +6,21 @@
 -	-
 1 kHz test tone	1 kHz 测试音
 8 MHz	8 MHz
+ACARS aircraft data link messages around 131 MHz	ACARS 航空器数据链消息，常见于 131 MHz 附近。
+ACARS: short messages between aircraft and the ground	解码航空器与地面站之间的 ACARS 短消息，可查看报文内容、时间及相关链路信息。
+ADS-B / Mode S: aircraft on 1090 MHz	ADS-B / Mode S：1090 MHz 航空器信号。
+ADS-B aircraft position and identity reports	接收 1090 MHz ADS-B 广播，解码航空器识别信息、位置、高度、速度和航向，并在地图上显示航迹。
+Airband AM voice, 118 to 137 MHz: several 25 and 8.33 kHz channels at once; also the military UHF air band, 225 to 400 MHz (25 kHz channels, 243.000 guard)	航空频段 AM 语音：118–137 MHz，可同时监测多个 25 kHz 和 8.33 kHz 信道；也支持 225–400 MHz 军用 UHF 航空频段（25 kHz 信道，包含 243.000 MHz 紧急守听频率）。
+Airband: tower, ground and ATIS voice on several channels at once	同时接收多个航空 VHF/UHF AM 语音信道，可用于监听塔台、地面管制、ATIS 自动终端情报服务等通信，并查看各信道活动情况。
+AIS ship transponders on 161.975 and 162.025 MHz	AIS 船舶自动识别系统：161.975 MHz 和 162.025 MHz 船载应答机信号。
+AIS: ship positions and identities	解码船舶 AIS 报文，显示船名、MMSI、位置、航向、航速及其他航行信息，并在地图上呈现船舶动态。
 AM broadcast on medium wave and shortwave (the general receiver in AM, with MW and SW presets)	中波和短波 AM 广播接收，使用通用接收机中的 MW/SW 频段预设。
 AM broadcast: medium wave 531 - 1602 kHz and the shortwave broadcast bands, in the general receiver (AM mode)	通用 AM 接收模式，用于收听中波（MW）和短波（SW）广播；常见中波广播频率约为 531–1602 kHz。可配合短波广播时刻表及宽带采集中的多信号搜索工具使用。
 AM stereo, C-QUAM (Motorola) on medium wave: the 25 Hz pilot found, left and right from the phase of the carrier, a stereo / mono indicator and the audio on the sound card; plain AM stations play as mono	中波 C-QUAM（Motorola）AM 立体声：检测 25 Hz 导频，根据载波相位恢复左右声道，并显示立体声/单声道状态；普通 AM 电台以单声道播放。
 AM stereo: C-QUAM on medium wave, stereo found by its 25 Hz pilot	AM 立体声：中波 C-QUAM 解码，通过 25 Hz 导频识别立体声。
 Are you sure? This clears all previous data and cannot be undone.	确定吗？这将清除所有先前的数据，且无法撤销。
+ATIS, the Automatic Transmitter Identification System of the European inland waterways (Rhine, Danube, Rhone ...; not AIS): a VHF radio sends its ten digit identity by itself when the operator lets go of the push-to-talk key, 1200 baud FSK with 1300 and 2100 Hz tones in the DSC code (ETSI EN 300 698-1 annex B). The voice of the channel plays as narrow FM, the identity is decoded, checked and listed with the country, the call sign it spells and the ship name when the MMSI is in your name table. Tune an inland channel (156.3 to 162.0 MHz; 10 and 6 are common intership channels)	ATIS（内陆水道自动发射机识别系统）：用于欧洲莱茵河、多瑙河、罗讷河等内河航道（不是 AIS）。船员松开 PTT 键时，VHF 电台自动发送十位识别码；采用 1200 Bd FSK，音调为 1300 Hz 和 2100 Hz，符合 DSC 编码（ETSI EN 300 698-1 附录 B）。本模式以窄带 FM 播放信道语音，解码并校验识别码，列出国家、对应呼号；若 MMSI 存在于本地名称表，还会显示船名。请调谐至 156.3–162.0 MHz 的内陆水道信道，10 和 6 频道常用于船舶间通信。
+ATIS: identity of the ship that just stopped talking (country, call sign, name), message list, stations heard, narrow FM audio of the channel	识别刚结束通话的船舶，显示其国家、呼号和名称，并提供消息列表、已接收电台列表及该信道的窄带 FM 语音。注意 ATIS 用于内陆水道，与 AIS 是不同系统。
 Audio file	音频文件
 Audio input	音频输入
 Baud	波特率
@@ -28,18 +38,31 @@ DATV (DVB-S/S2 file)	DATV（DVB-S/S2 文件）
 Default input	默认输入
 Destination	目的地
 Device ID	设备 ID
+DGPS beacons: the differential correction stations that broadcast GPS corrections	接收播发 GPS 差分改正信息的地面信标，解析 RTCM SC-104 数据，包括参考站位置、卫星改正数、信标历书和台站文本，并显示台站标识、载波偏移、信号电平及校验结果。
+DGPS differential beacons, 283.5 - 325 kHz: MSK at 50, 100 or 200 bit/s (found by itself) carrying RTCM SC-104 messages: the station ID, carrier offset, level, every message with its parity checked, and the decoded content (satellite corrections, reference station position, beacon almanac, station text; receive only)	DGPS 差分信标：283.5–325 kHz，采用 50、100 或 200 bit/s 的 MSK 调制（自动检测），传输 RTCM SC-104 消息。显示台站 ID、载波偏移和信号电平，对每条消息进行奇偶校验，并解码卫星改正数、参考站位置、信标历书和台站文本；仅接收。
 Dial frequency the decoder should assume (the sound card is not tuned)	解码器应假定的刻度频率（声卡不会调谐）
 DRM digital radio: DRM30 below 30 MHz, DRM+ in the VHF bands	DRM 数字广播接收：DRM30 用于 30 MHz 以下的中波和短波，DRM+ 用于 VHF 频段。可识别信道参数、列出音频与数据服务，并解码音频、文本消息、MOT 幻灯片、广播网站文本和 Journaline；可读取广播时刻表及备用频率。EPG/TPEG 等部分数据仅显示或统计，层级映射等功能尚未解码；部分 xHE-AAC 节目需要自行安装可选解码库。
 DRM30 and DRM+ digital radio (shortwave, medium wave, VHF)	DRM30 短波/中波与 DRM+ VHF 数字广播。
+Drone Remote ID (ASTM F3411 / ASD-STAN EN 4709-002 Open Drone ID) on 2.4 GHz: Bluetooth LE advertising and Wi-Fi beacons at once; serial number or session ID, UA type, position, height, speed and track, operator position and ID, on a table and a map (receive only: Remote ID is a public broadcast meant for anyone to read; nothing is transmitted)	无人机远程识别（ASTM F3411 / ASD-STAN EN 4709-002 Open Drone ID），工作于 2.4 GHz；可同时接收 Bluetooth LE 广播和 Wi-Fi 信标，在表格及地图中显示序列号或会话 ID、无人机类型、位置、高度、速度、航迹以及操作者位置和 ID。仅接收：远程识别是面向公众广播的信息，本模式不会发射信号。
+Drone Remote ID: drones and their operators, from the identification every drone must broadcast	接收无人机依法广播的 Remote ID 信息，支持 Bluetooth LE 和 Wi-Fi 两种传输方式。可查看无人机及操作者身份、位置、高度、速度和航迹，并在地图上显示；本模式纯接收，不会向无人机或操作者发送数据。
+DSC digital selective calling: distress alerts and calls, MF/HF and VHF channel 70	DSC 数字选择性呼叫：用于 MF/HF 通信及 VHF 70 频道的遇险报警和呼叫。
+DSC: digital selective calling between ships and coast stations	解码船舶与海岸电台之间的数字选择性呼叫报文，包括遇险报警、常规呼叫和应答信息；可查看 MMSI、呼叫类别及相关频率。
 DVB standard	DVB 标准
 File	文件
 FM broadcast radio (87.5 - 108 MHz), stereo and RDS	FM 调频广播（87.5–108 MHz），支持立体声和 RDS。
 FM broadcast radio with stereo and RDS	FM 广播接收：解调立体声音频，并解码 RDS（欧洲）/RBDS（北美）的台名、节目类型、广播文字和交通标志；支持频段扫描、电台收藏、多径检测与均衡、去加重、静噪及音调调节。
 Free text	自由文本
 Gain controls apply to radios only (not to a recording, a sound card, or the synthetic signal)	增益控制只对电台有效（不用于录音、声卡或合成信号）
+GNSS satellites (GPS, GLONASS, BeiDou, Galileo) around 1575 MHz, needs an active antenna	GNSS 卫星信号：GPS、GLONASS、北斗和 Galileo，主要位于 1575 MHz 附近，需要有源天线。
+GNSS: satellite tracking and position fix	跟踪可见 GNSS 卫星并尝试定位，显示卫星信号及接收状态。接收效果取决于天线、前端和天空视野；通常需要适用于 GNSS 频段的有源天线。
 HD Radio (NRSC-5) digital sidebands of FM and AM stations (USA)	HD Radio（NRSC-5）：美国 AM/FM 广播的数字边带信号。
 HD Radio: the digital part of hybrid FM and AM stations	HD Radio 数字广播：接收 AM/FM 模拟与数字混合广播，显示 HD 子频道、台呼、节目名称和艺术家信息、专辑封面及 AAS 数据业务；部分交通、天气和图像内容也可显示。HD 音频需要自行安装 HDC 解码库，OnAir 不附带该组件。
+HF weather fax (radiofax): weather charts for ships on upper sideband	HF 气象传真（Radiofax）：通过上边带接收面向船舶播发的天气图。
+HFDL: ACARS, squitters and positions of aircraft over oceans and remote areas, on HF	解码航空器与地面站之间的 HF 数据链消息，包括 ACARS 报文、squitter 广播及远洋和偏远地区航空器的位置相关信息。
+HFDL: the HF aircraft data link (ARINC 635), 3 to 22 MHz, every channel in the band at once	HFDL：3–22 MHz 高频航空器数据链（ARINC 635），可同时监测该频段内的多个信道。
 I/Q stereo	I/Q 立体声
+ILS approach guidance: localizer 108.10 - 111.95 MHz, glide slope 329 - 335 MHz, marker beacons on 75 MHz	ILS 仪表着陆系统：航向信标（Localizer）108.10–111.95 MHz，下滑信标（Glide Slope）329–335 MHz，指点信标 75 MHz。
+ILS: left / right of the runway centreline and above / below the glide path	显示相对于跑道中心线的左右偏差，以及相对于下滑道的高低偏差，辅助观察 ILS 进近引导信号。
 Input device	输入设备
 Latitude	纬度
 libcodec2 is not loaded: live encode is off. A 1 kHz tone, silence or a WAV/MP3 can still be sent.	libcodec2 未加载：实时编码已关闭。仍可发送 1 kHz 音调、静音或 WAV/MP3。
@@ -49,11 +72,21 @@ Live voice is encoded with Codec 2 (libcodec2).	实时语音使用 Codec 2 (libc
 Longitude	经度
 Look for Red Pitaya boards on this computer's networks again	重新查找本机网络上的 Red Pitaya 板
 LSB audio	LSB 音频
+Marine VHF voice, channels 1 to 88 at 156 to 162 MHz: narrow FM with squelch, a channel picker with names and uses (16 distress, 70 DSC, 13 bridge to bridge ...), up / down, scan with a priority watch on 16, every channel of the span at once with an activity list, a call log and a recording per channel	海事 VHF 语音：156–162 MHz 的 1–88 频道，窄带 FM 和静噪；提供带名称及用途的频道选择器（16 频道遇险与安全通信、70 频道 DSC、13 频道船舶间通信等）、频道切换、扫描及 16 频道优先守听。可同时监测所选范围内的全部信道，显示活动列表、呼叫记录，并分别录制各频道。
+Marine VHF: channel picker, scan, 16 watch, whole-span activity list, recording; regional plans (ITU, Europe, Baltic, USA, Canada)	用于接收海事 VHF 船岸及船舶间语音通信。支持 ITU、欧洲、波罗的海、美国和加拿大等地区频道规划；可扫描信道、优先守听 16 频道、查看全频段活动列表，并保存呼叫日志和分信道录音。
 Message	消息
 MHz	MHz
 Mic level	麦克风电平
 Microphone	麦克风
 Mode	模式
+Mode A / C transponder replies on 1090 MHz: the squawk (Mode A, four octal digits) and the altitude (Mode C, 100 ft steps) of aircraft that answer secondary radar, with the ident pulse, shown beside the Mode S aircraft of the same capture on the ADS-B map and matched to them by squawk or altitude. Needs the same radio as ADS-B (2 Msps or more, 4 Msps recommended)	Mode A/C 二次雷达应答：在 1090 MHz 解码应答航空器的四位八进制应答码（Mode A）、气压高度（Mode C，每级 100 英尺）及 IDENT 脉冲，并与同次采集中 ADS-B 地图上的 Mode S 航迹辅助匹配；采样率至少 2 Msps，建议 4 Msps。
+Mode A/C: squawks and altitudes of aircraft answering secondary radar	显示二次监视雷达 Mode A/C 应答中的应答码、高度和 IDENT 状态，并尝试依据应答码或高度与同一采集数据中的 ADS-B / Mode S 航空器关联。需要与 ADS-B 相同的射频采集条件。
+Mode S uplink: interrogators, rotation periods, aircraft asked for registers, TCAS coordination	分析 Mode S 地面询问信号，识别询问设备、扫描周期、请求的航空器寄存器以及 TCAS 协调相关询问。此模式接收的是地面询问，不是航空器的 1090 MHz 应答。
+Mode S uplink: the 1030 MHz interrogations of radars and ACAS (Mode A/C, intermode, UF0 to UF24); needs 8 Msps	Mode S 上行链路：接收雷达和 ACAS 在 1030 MHz 发出的询问信号（Mode A/C、交错询问及 UF0–UF24）；建议采样率至少 8 Msps。
+NAVTEX navigational and weather warnings to ships, 518 kHz (SITOR-B)	NAVTEX 航行和气象警告广播：518 kHz，采用 SITOR-B。
+NAVTEX: safety messages for ships on 518 and 490 kHz	解码面向船舶播发的航行警告、气象预报及海上安全信息；常见频率为国际频率 518 kHz，部分地区还使用 490 kHz。
+NDB (non-directional beacon) on long wave, 190-535 kHz: the Morse ident of an aeronautical beacon (a keyed 400 Hz or 1020 Hz tone, or a keyed carrier, about 7 WPM). Receive only. Not the HF beacon list	NDB 无方向信标：长波 190–535 kHz，解码航空导航信标的莫尔斯识别码（400 Hz 或 1020 Hz 键控音，也可能是键控载波，约 7 WPM）；仅接收，不属于 HF 信标列表。
+NDB: the Morse identification of a long-wave navigation beacon	检测长波航空 NDB 信标并解码其莫尔斯识别码。信号可采用音频键控或载波键控方式；此模式不负责列出 HF 信标。
 No Red Pitaya answered on this computer's networks (is its SDR transceiver app running?): type its address.	本机网络上没有 Red Pitaya 应答（其 SDR 收发器应用是否在运行？）：请输入其地址。
 Path	路径
 QO-100 path	QO-100 路径
@@ -61,6 +94,8 @@ Radio ID	无线电 ID
 Report	报告
 Roll-off	滚降
 searching for Red Pitaya boards…	正在查找 Red Pitaya 板…
+SELCAL (ARINC 714), the two-pair tone call that alerts an aircraft's crew on an HF or VHF airband voice channel: 16 tones from 312.6 to 1479.1 Hz, two pairs of one second, written as four letters such as AM-CP. Every call is logged with the time, the four tone frequencies, the dial frequency and the aircraft when its code is in your own table (selcal_aircraft.tsv). A code names an airframe and carries no position, so there is no map. Tune an aeronautical HF channel (USB, for example 8.891 MHz) or a VHF airband channel (AM)	SELCAL（ARINC 714）航空器选择呼叫：在 HF 或 VHF 航空语音信道上，通过两组双音序列提醒机组。使用 16 种频率为 312.6–1479.1 Hz 的音调，每组持续 1 秒，以四个字母表示，例如 AM-CP。记录每次呼叫的时间、四个音调频率、调谐频率；若代码存在于本地 selcal_aircraft.tsv 表中，还会显示对应航空器。代码只标识机体，不包含位置，因此不显示地图。请调谐至航空 HF（例如 8.891 MHz USB）或 VHF 航空 AM 信道。
+SELCAL: which aircraft is being called on the channel	检测当前信道上正在被呼叫的航空器，识别 SELCAL 四音代码，并记录呼叫时间、音调频率和接收频率；可通过用户维护的代码表关联航空器信息。
 Send analog NFM of the audio instead of the digital test pattern	发送音频的模拟 NFM，而不是数字测试图案
 Send analog NFM of the microphone or a file instead of the test scene	发送麦克风或文件的模拟 NFM，而不是测试场景
 Shift	频移
@@ -77,6 +112,14 @@ this mode has no transmit generator	此模式没有发射发生器
 This vocoder cannot encode: OnAir loads mbelib for decode only (AMBE/IMBE). Destination ID / talkgroup / colour code still go on the air; voice bits are the test pattern. A 1 kHz tone, silence or a WAV/MP3 can be sent as analog NFM instead.	此声码器无法编码：OnAir 仅加载 mbelib 用于解码 (AMBE/IMBE）。目的地 ID / 通话组 / 色码仍会发送；语音比特为测试图案。也可改为以模拟 NFM 发送 1 kHz 音调、静音或 WAV/MP3。
 To	收件人
 USB audio	USB 音频
+VDES (VHF Data Exchange System, ITU-R M.2092): ASM messages on 161.950 / 162.000 MHz decoded (GMSK 9.6 kbit/s, AIS framing, CRC checked); AIS-like frames show their position, on the Map tab and as !AIVDM sentences over UDP for a chart program (the AIS data feed); VDE-TER bursts on the 157.2 and 161.8 MHz channels detected with bandwidth, level and modulation class (frames not decoded)	VDES（甚高频数据交换系统，ITU-R M.2092）：解码 161.950 / 162.000 MHz 的 ASM 报文（GMSK 9.6 kbit/s，AIS 帧格式并进行 CRC 校验）；类似 AIS 的帧可在地图中显示位置，也可通过 UDP 以 !AIVDM 语句输出给海图软件。同时检测 157.2 和 161.8 MHz 信道上的 VDE-TER 突发，记录带宽、信号电平和调制类别，但不解码其帧内容。
+VDES: ASM frames decoded, VDE-TER bursts logged and classified	解码 VDES ASM 报文并显示其中的位置数据；检测和分类 VDE-TER 突发，记录信号带宽、电平和调制类型。可将 ASM 数据作为 AIS 兼容数据馈送至外部海图软件。
+VDL Mode 2: ACARS and ATN messages between aircraft and ground stations, positions on a map	解码航空器与地面站之间的 VDL Mode 2 数据链帧，识别 ACARS 和 ATN 消息，并在可用时显示位置。支持多信道采集、会话记录和数据导出。
+VDL Mode 2: the aircraft data link on 136.725 to 136.975 MHz, every channel at once. Every frame of the session is kept with its UTC date and time and can be saved as CSV, JSON or text; under Advanced the bandwidth and the sample rate can be set to anything (Custom)	VDL Mode 2：航空器数据链，覆盖 136.725–136.975 MHz，可同时接收该范围内的多个信道。会话中的每个帧均保留 UTC 日期和时间，并可导出为 CSV、JSON 或文本；高级设置中可自定义带宽和采样率。
+VDL Mode 3: management, voice and data bursts on a 25 kHz VHF channel, receive only	观察 25 kHz VHF 信道中的 VDL Mode 3 管理、语音和数据突发，检查突发类型及纠错校验结果。系统数据和头字段以原始值呈现；语音内容不解码。
+VDL Mode 3: TDMA D8PSK voice and data link on 118 to 137 MHz (ICAO Annex 10; trialled, never deployed; synthetic + spec; receive only). Burst kinds, Golay and Reed-Solomon checked, data octets; the system data and headers as raw values (ICAO Doc 9805 is not public), voice not decoded	VDL Mode 3：118–137 MHz 的 TDMA/D8PSK 语音与数据链（ICAO Annex 10；曾进行试验但未投入实际部署；目前支持合成信号和规范验证，仅接收）。可识别突发类型、校验 Golay 和 Reed-Solomon 编码，并显示数据字节及系统头字段原始值；不解码语音。
+VDL Mode 4: STDMA GFSK data link on 118 to 137 MHz (synthetic + spec; receive only)	VDL Mode 4：118–137 MHz 的 STDMA/GFSK 数据链（目前支持合成信号和规范验证，仅接收）。
+VDL Mode 4: synchronization and DLS bursts, CPR positions when decoded in the clear	检测 VDL Mode 4 同步信号和 DLS 突发；对于可明文解码的数据，可解析 CPR 位置。当前主要用于信号结构验证，不代表能够完整解码实际网络业务。
 View	视图
 Help	帮助
 Language	语言
@@ -99,6 +142,8 @@ searching	正在搜索
 syncing	正在同步
 locked	已锁定
 Locked	已锁定
+VOR navigation beacons, 108 to 118 MHz: the radial, the identification and a position from two stations	VOR 航向信标：108–118 MHz，解算径向方位、识别码，并可利用两个信标估算位置。
+VOR: your bearing from a navigation beacon, its Morse identification and voice	显示相对于 VOR 导航台的径向方位，解码莫尔斯识别码及语音信息；同时使用两个导航台时，可据此估算接收位置。
 Warning: ADS-B simulates aircraft. Send it only into a dummy load or a shielded setup, never to an antenna.	警告：ADS-B 会模拟飞机。只能发送到假负载或屏蔽环境中，切勿接到天线。
 Warning: AIS simulates vessels. Send it only into a dummy load or a shielded setup, never to an antenna: false ships can confuse real receivers, which is a safety risk and illegal in most places.	警告：AIS 会模拟船舶。只能发送到假负载或屏蔽环境中，切勿接到天线：虚假船舶可能干扰真实接收机，这有安全风险，且在大多数地方违法。
 WAV / MP3 file	WAV / MP3 文件
@@ -106,6 +151,7 @@ weak	弱
 stereo	立体声
 mono	单声道
 radio disconnected	无线电设备已断开
+Weather fax: HF radiofax charts for ships	解调 HF 无线电气象传真信号，逐行还原天气分析图、预报图及海洋气象图像。通常使用 USB 接收。
 What to send	发送内容
 WPM	WPM
 yes	是
