@@ -5907,6 +5907,8 @@ Crystal %+.3f ppm +/- %.3f, trend %+.4f ppm a minute	晶振 %+.3f ppm +/- %.3f�
 Ctrl+Enter saves	Ctrl+回车 保存
 Ctrl-click to type any value (no limit). Keep the signal and its sidebands inside it, and the neighbours outside.	Ctrl+点击可输入任意值（无限制）。让信号及其边带保持在带宽内，邻道信号留在外面。
 CubeSat	立方星
+CubeSat telemetry from amateur satellites on 2 m / 70 cm (145.8 - 146 and 435 - 438 MHz): AX.25 at 1200 baud AFSK and 9600 baud G3RUH, GOMspace AX100 Mode 5 (ASM + Golay + Reed-Solomon) and Mode 6, CCSDS Reed-Solomon frames, GOMspace U482C (AFSK), CCSDS concatenated (Viterbi + RS), SPUTNIX USP, NGHam and Mobitex / BEESAT; callsigns, hex and ASCII dumps, satellite names from an editable table, KISS out to SatNOGS-style tools; the pass planner starts it with Doppler and sets the framing and baud rate from the gr-satellites satellite table. AX100 Mode 5, AX100 Mode 6, USP, NGHam, U482C and BEESAT / Mobitex also have a mode-list entry of their own (the same decoder, one framing each)	业余卫星立方星遥测，覆盖 2 米和 70 厘米波段（145.8–146 MHz、435–438 MHz）：支持 AX.25（1200 baud AFSK、9600 baud G3RUH）、GOMspace AX100 Mode 5（ASM、Golay、Reed-Solomon）和 Mode 6、CCSDS Reed-Solomon 帧、GOMspace U482C（AFSK）、CCSDS 级联编码（Viterbi + Reed-Solomon）、SPUTNIX USP、NGHam 以及 Mobitex / BEESAT。可显示呼号、十六进制和 ASCII 帧内容，并从可编辑卫星表读取卫星名称；支持 KISS 输出，可连接 SatNOGS 等工具。过境规划器可自动跟踪多普勒，并根据 gr-satellites 卫星表设置帧格式和波特率。AX100 Mode 5/6、USP、NGHam、U482C 和 BEESAT / Mobitex 也提供独立模式入口，使用同一解码器但分别固定对应帧格式。
+CubeSat telemetry: frames from amateur satellites, named and dumped	业余卫星遥测：AX.25、AX100、CCSDS 等帧解码与 KISS 输出
 Current	当前
 Custom (OBT, VHF / UHF)	自定义（OBT，VHF / UHF）
 Custom decoder (rtl_433 flex syntax)	自定义解码器（rtl_433 flex 语法）
@@ -6219,6 +6221,8 @@ Enter your callsign first: the cluster, RBN and PSK Reporter need it.	先输入�
 Enter your grid locator for the paths, distances and bearings.	输入网格定位器以显示路径、距离和方位。
 Equalizer	均衡器
 Erminaz cubesat	Erminaz 立方星
+ERMINAZ cubesat on 435.775 MHz: 9600 bit/s FSK, CCSDS frames with Reed-Solomon	ERMINAZ 立方星：435.775 MHz，9600 bit/s FSK，解码带 Reed-Solomon 校验的 CCSDS 帧并记录帧日志。当前仅通过模拟信号验证。另有一条 ERMINAZ-2U 在 435.9 MHz 的真实 SatNOGS 观测出现同步命中，但没有有效帧；它与此模式对应的发射源不同，尚未查明原因。
+Erminaz cubesat: 9k6 FSK CCSDS frames	Erminaz：435.775 MHz、9600 bit/s FSK CCSDS 帧（仅模拟验证）
 Error (km)	误差（公里）
 Error check	错误检查
 Error correction (LDPC, Viterbi) runs on the graphics card for the modes that have a GPU stage. Off: the CPU does it all. The decoded result is the same.	纠错（LDPC、Viterbi）在有 GPU 阶段的模式下运行于显卡。关闭：全部由 CPU 完成。解码结果相同。
@@ -6586,6 +6590,8 @@ GeoNetCast files, C-band	GeoNetCast 文件，C 波段
 Geofences	地理围栏
 Geometry	几何
 Geoscan cubesats	Geoscan 立方星
+Geoscan cubesats on 70 cm (StratoSat-TK1, RTU-MIREA1, TUSUR-GO, VIZARD-ION, COLIBRI-S, HORIZON): 9600 bit/s FSK, 66-byte frames with CRC. A 70 cm Yagi or vertical works during a pass	Geoscan 立方星系列（StratoSat-TK1、RTU-MIREA1、TUSUR-GO、VIZARD-ION、COLIBRI-S、HORIZON）：70 cm 波段，9600 bit/s FSK，66 字节 PN9 帧并进行 CRC 校验。可查看接收帧日志。已有 SatNOGS 真实观测记录验证：StratoSat-TK1 的一次过境收到 6 个 CRC 正确帧。建议使用 70 cm 八木天线或垂直天线，在卫星过境期间接收。
+Geoscan cubesats: 9k6 FSK frames on 70 cm	Geoscan 立方星：70 cm、9600 bit/s FSK 帧接收（已有真实观测验证）
 Geostationary	地球同步
 Get me listening	让我开始收听
 Get the schedule from drm.org	从 drm.org 获取时间表
@@ -7233,6 +7239,8 @@ Lower is better quality and more bits. The rate is capped at twice the bitrate a
 Lower the gain by about %.0f dB: the signal is overloading the radio.	将增益降低约 %.0f dB：信号使电台过载。
 Lowest elevation (deg)##csm_el	最低仰角（度）##csm_el
 Lucky-7 cubesat	Lucky-7 立方星
+Lucky-7 cubesat on 437.525 MHz: 4800 bit/s FSK, 35-byte frames with telemetry and picture chunks	Lucky-7 立方星：437.525 MHz，4800 bit/s FSK，采用 16 位同步字和 Si4463 扰码，帧中包含遥测及图像分块。当前可识别遥测类型并记录帧，但尚未将图像分块重组成完整图像。2024 年的真实 SatNOGS 录音可以检测到同步字，但尚无帧通过 CRC 校验，因此真实信号解码仍未验证。
+Lucky-7 cubesat: 4k8 FSK frames	Lucky-7：437.525 MHz、4800 bit/s FSK 遥测帧（图像分块尚未重组）
 Luxembourg	卢森堡
 M downlink	M 下行链路
 M uplink	M 上行链路
@@ -9002,6 +9010,8 @@ Speech heard, nothing readable in it yet (	听到语音，其中还没有可读�
 Speech: the user-installed TETRA codec, clear calls only. Nothing encrypted is decoded.	语音：用户安装的 TETRA 编解码器，仅明文呼叫。不解密任何加密内容。
 Speed (Bd, 0 = automatic)	速率（Bd，0 = 自动）
 Spino cubesat	Spino 立方星
+AMSAT-F Spino cubesat on 435.2 MHz: 2400 bit/s FSK, variable-length frames with CRC	AMSAT-F Spino 立方星：435.2 MHz，2400 bit/s FSK，使用 0x2EFC9827 同步字，帧长度可变并带 CRC。当前仅提供帧日志；尚无对应速率的真实接收记录，且发射源被列为不活跃，因此目前仅通过模拟信号验证。
+Spino cubesat: 2k4 FSK frames	Spino：435.2 MHz、2400 bit/s FSK 可变长帧（仅模拟验证）
 Split (fake it)	异频（模拟）
 Split off	分离异频
 Split: they listen on	异频：对方收听
