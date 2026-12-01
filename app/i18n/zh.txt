@@ -8532,6 +8532,8 @@ Runs the signal generator at the radio's sample rate into nothing: no radio is o
 Runway	跑道
 Russia	俄罗斯
 S-band CCSDS satellites	S 频段 CCSDS 卫星
+S-band and L-band CCSDS downlinks: pick the satellite from the table (Jason-3, CloudSat, FORMOSAT, Hinode, SMAP, Falcon 9, Starship, Crew Dragon and many others), tuning and frame format are set for you. Frames, virtual channels and spacecraft IDs; Needs a tracking S-band dish	接收 S 波段和 L 波段 CCSDS 下行链路。可从卫星表中选择 Jason-3、CloudSat、FORMOSAT、Hinode、SMAP、Falcon 9、Starship、Crew Dragon 等目标，程序会自动设置调谐频率和帧格式。支持 BPSK、QPSK、OQPSK、PM、FSK，以及卷积码、NRZ-M、扰码和 Reed-Solomon 等帧处理；显示帧、虚拟信道和航天器 ID，并提供帧日志。卫星表包含 46 个链路配置。当前仅通过模拟信号验证，尚无真实录音；不解析各卫星的仪器载荷数据。需要跟踪式 S 波段抛物面天线。
+S-band CCSDS: satellite table, frames (needs a tracking dish)	S 波段 CCSDS：卫星参数表、帧与虚拟信道记录（需跟踪式抛物面天线）
 S/N against dispersion measure	信噪比对色散量
 S/N against period	信噪比对周期
 S4 comes from the receiver's 1 Hz C/N0: only slow, strong scintillation shows. Multipath is judged at the end of each pass.	S4 根据接收机的 1 Hz C/N0 计算：只有缓慢且强烈的电离层闪烁才会显现。多径在每次过境结束时评估。
