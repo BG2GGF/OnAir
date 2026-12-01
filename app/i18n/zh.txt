@@ -48,13 +48,27 @@ Drone Remote ID: drones and their operators, from the identification every drone
 DSC digital selective calling: distress alerts and calls, MF/HF and VHF channel 70	DSC 数字选择性呼叫：用于 MF/HF 通信及 VHF 70 频道的遇险报警和呼叫。
 DSC: digital selective calling between ships and coast stations	解码船舶与海岸电台之间的数字选择性呼叫报文，包括遇险报警、常规呼叫和应答信息；可查看 MMSI、呼叫类别及相关频率。
 DVB standard	DVB 标准
+Elektro-L N3 / N4 / N5 L-band weather: HRIT and LRIT on 1691 MHz (BPSK, Viterbi, Reed-Solomon, CCSDS / xRIT, the same product path as GOES) and GGAK space-weather PCM/PM on 1693 MHz at 5 ksym/s. Pick the spacecraft and the link. Needs a dish with an LNA. Receive only	Elektro-L N3 / N4 / N5 L 波段气象数据：1691 MHz 的 HRIT/LRIT（BPSK、Viterbi、Reed-Solomon、CCSDS/xRIT，处理流程与 GOES 相同），以及 1693 MHz、5 ksym/s 的 GGAK 空间天气 PCM/PM 信号。可选择航天器和链路。需要带 LNA 的抛物面天线，仅接收。
+Elektro-L: geostationary weather images (HRIT / LRIT) and GGAK (needs a dish and an LNA)	接收 Elektro-L 地球静止气象卫星的 HRIT/LRIT 图像和 GGAK 空间天气遥测。可选择卫星及信号链路，图像按 CCSDS/xRIT 流程处理。需要带馈源 LNA 的抛物面天线；本模式仅接收。
+FengYun-2 (FY-2G 105°E, FY-2H 79°E) S-VISSR on 1687.5 MHz: uncoded differential BPSK at 660 ksym/s, one scan line per frame. Pictures of IR1 10.8, IR2 12, IR3 6.75 (water vapour), IR4 3.75 um and the visible channel (half resolution), built line by line over about 25 minutes; the bit error ratio comes from the known preamble. Needs a dish (about 1.2 m) with an LNA and filter. Receive only	风云二号（FY-2G 东经 105°、FY-2H 东经 79°）S-VISSR：1687.5 MHz，未编码差分 BPSK，660 ksym/s，每帧包含一条扫描线。图像包括 IR1 10.8 μm、IR2 12 μm、IR3 6.75 μm（水汽）、IR4 3.75 μm 和半分辨率可见光通道，约 25 分钟逐行生成；误码率根据已知前导码估算。需要约 1.2 米抛物面天线、LNA 和滤波器；仅接收。
+FengYun-4 LRIT on 1697 MHz, FY-4A (104.7°E, DVB-S2 QPSK 2/5 at 90 ksym/s) or FY-4B (DVB-S2 QPSK 8/9 at 120 ksym/s; the satellite is a choice in the panel), carrying CCSDS xRIT files. The AGRI pictures (JPEG 2000 segments, put together per channel and region), text and admin files, with the DVB-S2 lock, the data units and a hint when nothing decodes. Needs a dish (about 1 m) with an LNA and filter at the feed. Receive only	风云四号 LRIT：1697 MHz。可选择 FY-4A（东经 104.7°，DVB-S2 QPSK 2/5，90 ksym/s）或 FY-4B（DVB-S2 QPSK 8/9，120 ksym/s），接收 CCSDS xRIT 文件。重组 AGRI 各通道、各区域的 JPEG 2000 图像，并显示文本和管理文件、DVB-S2 锁定状态及数据单元信息。需要约 1 米抛物面天线，并在馈源处安装 LNA 和滤波器；仅接收。
+FengYun-4A HRIT-II/III on 1679 MHz: DVB-S2 QPSK 5/6 at 1 Msym/s carrying CCSDS xRIT files, the full-resolution AGRI pictures per channel and region (JPEG 2000). Needs a dish (about 1.2 m or more) with an LNA and filter. Receive only	风云四号 A 星 HRIT-II/III：1679 MHz，DVB-S2 QPSK 5/6，1 Msym/s，传输 CCSDS xRIT 文件及各通道、各区域的全分辨率 AGRI JPEG 2000 图像。需要约 1.2 米或更大口径的抛物面天线，并配备 LNA 和滤波器；仅接收。
 File	文件
 FM broadcast radio (87.5 - 108 MHz), stereo and RDS	FM 调频广播（87.5–108 MHz），支持立体声和 RDS。
 FM broadcast radio with stereo and RDS	FM 广播接收：解调立体声音频，并解码 RDS（欧洲）/RBDS（北美）的台名、节目类型、广播文字和交通标志；支持频段扫描、电台收藏、多径检测与均衡、去加重、静噪及音调调节。
 Free text	自由文本
+FY-2 S-VISSR: full-disk scan-line pictures from FengYun-2 (needs a dish and an LNA)	接收风云二号 S-VISSR 静止气象卫星扫描线数据，逐行重建全圆盘红外和可见光图像。图像包含多个红外通道及水汽通道，完整生成约需 25 分钟。需要约 1.2 米抛物面天线和馈源 LNA。
+FY-4 LRIT: geostationary weather pictures from FengYun-4A or 4B (needs a dish and an LNA)	接收风云四号静止气象卫星 LRIT 数据，解码 DVB-S2 并重组 AGRI 图像及相关文件。可在面板中选择 FY-4A 或 FY-4B，查看锁定状态和数据接收情况。需要带 LNA 与滤波器的约 1 米抛物面天线。
+FY-4A HRIT: full-resolution geostationary pictures from FengYun-4A (needs a dish and an LNA)	接收 FY-4A 高分辨率 HRIT-II/III 数据，解码 DVB-S2 并重组各通道、各区域的 AGRI 图像。该链路需要较高的天线增益，建议使用约 1.2 米或更大口径的抛物面天线，并在馈源处配置 LNA 和滤波器。
 Gain controls apply to radios only (not to a recording, a sound card, or the synthetic signal)	增益控制只对电台有效（不用于录音、声卡或合成信号）
+GK-2A (GEO-KOMPSAT-2A, Korea, 128.2°E) HRIT on 1695.4 MHz: QPSK at 3 Msym/s (3 Mbit/s of frames), rate 1/2 Viterbi, Reed-Solomon (255,223), CCSDS frames, xRIT files with the 16-channel full-disk pictures (JPEG 2000, assembled from their segments). KMA encrypts the pictures with DES: import your KMA key file to see them (none are built in); the .lrit files are saved either way. Needs a dish with an LNA, a radio that runs 6.4 Msps or more and GK-2A above your horizon. Receive only	韩国 GEO-KOMPSAT-2A（GK-2A，东经 128.2°）HRIT：1695.4 MHz，QPSK 3 Msym/s（帧速率 3 Mbit/s），1/2 Viterbi、Reed-Solomon（255,223）及 CCSDS 帧。重组 16 通道 JPEG 2000 全圆盘图像。图像受 KMA DES 加密，需导入自己的 KMA 密钥文件才能查看；数据文件仍会保存。需要带 LNA 的抛物面天线和至少 6.4 Msps 的接收设备，并确保卫星位于地平线上方。仅接收。
+GK-2A (GEO-KOMPSAT-2A, Korea, 128.2°E) LRIT on 1692.14 MHz: BPSK at 128 ksym/s, rate 1/2 Viterbi, Reed-Solomon (255,223), CCSDS frames, xRIT files with full-disk pictures per channel (JPEG 2000, put together from their segments), schedule and additional-data text. KMA encrypts the pictures with DES: import your KMA key file to see them (none are built in); the .lrit files are saved either way. Needs a dish with an LNA and GK-2A above your horizon (East Asia, Australia, western Pacific). Receive only	韩国 GEO-KOMPSAT-2A（GK-2A，东经 128.2°）LRIT：1692.14 MHz，BPSK 128 ksym/s，1/2 Viterbi、Reed-Solomon（255,223）、CCSDS 帧及 xRIT 文件。按通道重组 JPEG 2000 全圆盘图像，并显示时刻表和附加数据文本。韩国气象厅（KMA）使用 DES 加密图像，需导入自己的 KMA 密钥文件才能查看；无论是否有密钥，均会保存 .lrit 文件。需要带 LNA 的抛物面天线，并确保 GK-2A 位于地平线上方（东亚、澳大利亚和西太平洋地区）。仅接收。
+GK-2A HRIT: Korean geostationary weather pictures, 3 Msym/s QPSK (needs a dish, an LNA and a fast radio)	接收 GK-2A HRIT 高速气象数据，解码 QPSK/CCSDS 帧并重建 16 通道全圆盘图像。图像受 KMA DES 加密，显示图像需导入密钥文件。此模式对采样率要求较高，建议接收机至少支持 6.4 Msps，并配备抛物面天线和馈源 LNA。
+GK-2A LRIT: Korean geostationary weather pictures (needs a dish and an LNA, KMA keys for the pictures)	接收韩国 GK-2A 静止气象卫星 LRIT 数据，重建各通道 JPEG 2000 全圆盘图像并保存原始 .lrit 文件。图像受 KMA DES 加密，必须导入合法持有的密钥文件才能显示。需要 L 波段天线和馈源 LNA，并且卫星必须处于可见范围内。
 GNSS satellites (GPS, GLONASS, BeiDou, Galileo) around 1575 MHz, needs an active antenna	GNSS 卫星信号：GPS、GLONASS、北斗和 Galileo，主要位于 1575 MHz 附近，需要有源天线。
 GNSS: satellite tracking and position fix	跟踪可见 GNSS 卫星并尝试定位，显示卫星信号及接收状态。接收效果取决于天线、前端和天空视野；通常需要适用于 GNSS 频段的有源天线。
+GOES HRIT: geostationary weather images and EMWIN text (needs a dish and an LNA)	接收 GOES 地球静止气象卫星 HRIT/LRIT 图像和 EMWIN 气象文本，逐行重建全圆盘及中尺度图像，并将文件保存到指定目录。需要合适口径的天线、馈源 LNA 和稳定的 1694.1 MHz 接收链路。
+GOES-16 / 18 / 19 HRIT on 1694.1 MHz (BPSK 927 ksym/s, Viterbi, Reed-Solomon, CCSDS packets, LRIT files): full disk and mesoscale images (Rice, plain or JPEG) grow as their lines arrive, EMWIN weather text and admin messages, saved to a folder. Needs a dish (about 1 m, or a grid) with an LNA at the feed	GOES-16 / 18 / 19 HRIT：1694.1 MHz（BPSK 927 ksym/s，Viterbi、Reed-Solomon、CCSDS 数据包及 LRIT 文件）。逐行接收全圆盘和中尺度图像（Rice、未压缩或 JPEG），并接收 EMWIN 气象文本及管理消息，保存到文件夹。需要约 1 米反射面天线或网格天线，并在馈源处安装 LNA。
 HD Radio (NRSC-5) digital sidebands of FM and AM stations (USA)	HD Radio（NRSC-5）：美国 AM/FM 广播的数字边带信号。
 HD Radio: the digital part of hybrid FM and AM stations	HD Radio 数字广播：接收 AM/FM 模拟与数字混合广播，显示 HD 子频道、台呼、节目名称和艺术家信息、专辑封面及 AAS 数据业务；部分交通、天气和图像内容也可显示。HD 音频需要自行安装 HDC 解码库，OnAir 不附带该组件。
 HF weather fax (radiofax): weather charts for ships on upper sideband	HF 气象传真（Radiofax）：通过上边带接收面向船舶播发的天气图。
@@ -63,7 +77,13 @@ HFDL: the HF aircraft data link (ARINC 635), 3 to 22 MHz, every channel in the b
 I/Q stereo	I/Q 立体声
 ILS approach guidance: localizer 108.10 - 111.95 MHz, glide slope 329 - 335 MHz, marker beacons on 75 MHz	ILS 仪表着陆系统：航向信标（Localizer）108.10–111.95 MHz，下滑信标（Glide Slope）329–335 MHz，指点信标 75 MHz。
 ILS: left / right of the runway centreline and above / below the glide path	显示相对于跑道中心线的左右偏差，以及相对于下滑道的高低偏差，辅助观察 ILS 进近引导信号。
+Inmarsat Aero satellite data link: P channels at 600 and 1200 bit/s near 1545 MHz, and 10500 bit/s near 1546 MHz	Inmarsat Aero 航空卫星数据链：1545 MHz 附近的 600 和 1200 bit/s P 信道，以及 1546 MHz 附近的 10500 bit/s 信道。
+Inmarsat Aero: aircraft satellite data link, needs an L-band antenna	接收 Inmarsat Aero 航空卫星数据链信号，观察不同速率的 P 信道及航空通信链路活动。需要 L 波段天线。
+Inmarsat-C satellite messages (EGC safety and news broadcasts) near 1537.7 MHz	Inmarsat-C 卫星消息：1537.7 MHz 附近的 EGC 海上安全和新闻广播。
+Inmarsat-C: satellite safety and news broadcasts, needs an L-band antenna	接收 Inmarsat-C 卫星播发的增强群呼（EGC）信息，包括海上安全警告和新闻广播。需要 L 波段天线。
 Input device	输入设备
+Iridium satellite bursts around 1622 MHz	Iridium 卫星突发信号：约 1622 MHz。
+Iridium satellite downlink bursts, needs an L-band antenna	检测 Iridium 卫星网络的 L 波段下行突发信号，观察突发活动和信号特征。需要适用的 L 波段天线。
 Latitude	纬度
 libcodec2 is not loaded: live encode is off. A 1 kHz tone, silence or a WAV/MP3 can still be sent.	libcodec2 未加载：实时编码已关闭。仍可发送 1 kHz 音调、静音或 WAV/MP3。
 libcodec2 is not loaded: live encode is off. Destination callsigns still go on the air; voice bits are the known test pattern. A 1 kHz tone, silence or a WAV/MP3 can still be sent as analog NFM.	libcodec2 未加载：实时编码已关闭。目的地呼号仍会发送；语音比特为已知测试图案。仍可改为以模拟 NFM 发送 1 kHz 音调、静音或 WAV/MP3。
@@ -75,6 +95,8 @@ LSB audio	LSB 音频
 Marine VHF voice, channels 1 to 88 at 156 to 162 MHz: narrow FM with squelch, a channel picker with names and uses (16 distress, 70 DSC, 13 bridge to bridge ...), up / down, scan with a priority watch on 16, every channel of the span at once with an activity list, a call log and a recording per channel	海事 VHF 语音：156–162 MHz 的 1–88 频道，窄带 FM 和静噪；提供带名称及用途的频道选择器（16 频道遇险与安全通信、70 频道 DSC、13 频道船舶间通信等）、频道切换、扫描及 16 频道优先守听。可同时监测所选范围内的全部信道，显示活动列表、呼叫记录，并分别录制各频道。
 Marine VHF: channel picker, scan, 16 watch, whole-span activity list, recording; regional plans (ITU, Europe, Baltic, USA, Canada)	用于接收海事 VHF 船岸及船舶间语音通信。支持 ITU、欧洲、波罗的海、美国和加拿大等地区频道规划；可扫描信道、优先守听 16 频道、查看全频段活动列表，并保存呼叫日志和分信道录音。
 Message	消息
+Meteor-M LRPT: weather satellite pictures as the satellite passes	接收 Meteor-M 极轨气象卫星 LRPT 图像，实时逐行还原 MSU-MR 多通道图像并生成彩色合成图。可在卫星过境期间观察图像生成过程，完成后保存为 PNG。
+Meteor-M N2-3 / N2-4 weather pictures on 137.1 / 137.9 MHz (LRPT: OQPSK or QPSK, 72 or 80 ksym/s): the MSU-MR channels and a colour composite grow line by line during the pass, saved as PNG	Meteor-M N2-3 / N2-4 气象图像：137.1 / 137.9 MHz（LRPT：OQPSK 或 QPSK，72 或 80 ksym/s）。MSU-MR 各通道图像及彩色合成图会在卫星过境期间逐行生成，并保存为 PNG。
 MHz	MHz
 Mic level	麦克风电平
 Microphone	麦克风
