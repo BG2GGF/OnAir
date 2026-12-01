@@ -6527,8 +6527,12 @@ Function	功能
 GCOM-C1	GCOM-C1
 GCOM-W1	GCOM-W1
 GK-2A CDAS frames	GK-2A CDAS 帧
+GK-2A CDAS service: QPSK 3.096 Msym/s, CCSDS frames with Reed-Solomon, frame log and virtual channels. Needs a dish and 8 Msps	GK-2A CDAS 服务：QPSK 3.096 Msym/s，CCSDS 帧及 Reed-Solomon 校验，采用 5 路交织处理并记录帧和虚拟信道。当前仅提供帧日志，不解析上层遥测内容。需要抛物面天线和至少 8 Msps 的接收机；目前仅通过模拟信号验证。
+GK-2A CDAS: frames (needs a dish, 8 Msps)	GK-2A CDAS：卫星遥测帧与虚拟信道记录（需抛物面天线和 8 Msps 接收机）
 GK-2A UHRIT at 8070 MHz: DVB-S2, 15.6 Msym/s. Needs an X-band dish with a down-converter and about 28 Msps or more; recordings work.	GK-2A UHRIT，8070 MHz：DVB-S2，15.6 Msym/s。需要带下变频器的 X 波段天线和约 28 Msps 以上；录音可用。
 GK-2A UHRIT, X-band	GK-2A UHRIT，X 波段
+GK-2A UHRIT on 8070 MHz: DVB-S2, 15.6 Msym/s, CADUs with xRIT files. Needs an X-band dish, a down-converter and about 28 Msps or more; recordings work	GK-2A 超高分辨率图像传输（UHRIT）：8070 MHz，DVB-S2，15.6 Msym/s，接收 2048 字节 CADU 帧。经 CRC16 帧校验和 HDLC CRC32 分组校验后重组 xRIT 文件，并按文件标注名称保存。文件目前尚未接入 GK-2A 图像重建流程。需要 X 波段抛物面天线、下变频器和约 28 Msps 或更高采样率；通常使用录制文件进行解码。
+GK-2A UHRIT: xRIT files at X-band (dish, 28 Msps)	GK-2A UHRIT：X 波段 xRIT 文件接收（需抛物面天线、下变频器和约 28 Msps 接收机）
 GMR-2 class (IsatPhone type)	GMR-2 类（IsatPhone 型）
 GMR-2 class carriers	GMR-2 类载波
 GNSS	GNSS
