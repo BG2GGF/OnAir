@@ -6326,6 +6326,10 @@ Fax width	传真宽度
 Feed hunter: try every narrow carrier	Feed 猎手：尝试每个窄载波
 Fengyun-3 MERSI, X-band	风云-3 MERSI，X 波段
 Fengyun-3 pictures, 1.7 GHz	风云三号气象图像，1.7 GHz
+FY-3 AHRPT, the Fengyun-3 polar weather satellites (QPSK, two convolutional codes, 1701.4 MHz at 2.6 Msym/s for FY-3C and 1704.5 MHz at 2.8 Msym/s for FY-3A / B; FY-3D to FY-3H send it in X-band): VIRR and MERSI pictures line by line, the symbol rate measured by itself. Needs a dish (about 1 m or more, tracking the satellite) with an LNA at the feed and a fast radio (4 Msps or more: HackRF, Airspy, SDRplay, Pluto; not an RTL-SDR)	FY-3 AHRPT：风云三号极轨气象卫星高级高分辨率图像传输，采用 QPSK 调制和两路卷积编码。FY-3C 使用 1701.4 MHz、2.6 Msym/s；FY-3A/B 使用 1704.5 MHz、2.8 Msym/s；FY-3D 至 FY-3H 使用 X 波段。逐行重建 VIRR 和 MERSI 图像，并自动测量符号率。需要可跟踪卫星的抛物面天线及馈源 LNA；L 波段接收至少需要 4 Msps，X 波段型号还需要下变频器和更高采样率的接收机。
+FY-3 AHRPT: Fengyun-3 VIRR / MERSI pictures at 1.7 GHz (needs a dish and a fast radio)	风云三号 AHRPT：VIRR / MERSI 极轨气象图像（1.7 GHz，需抛物面天线和高速接收机）
+FY-3 MPT, the medium rate picture transmission of FY-3A, FY-3B and FY-3C (X-band 7750 / 7780 MHz, QPSK 18.7 Msym/s): the MERSI pictures, 250 m channels on the 1 km grid. Needs a dish with an X-band feed, a down-converter and a radio that samples 28 Msps or more (20 Msps gives a reduced result)	FY-3 MPT：风云三号 A/B/C 星的中速图像传输，使用 X 波段 7750 / 7780 MHz、QPSK 18.7 Msym/s。解码 MERSI 图像，并将 250 m 通道映射到 1 km 图像网格。需要 X 波段抛物面天线馈源、下变频器及采样率至少 28 Msps 的接收机；20 Msps 也可接收，但图像结果会有所降低。
+FY-3 MPT: Fengyun-3 MERSI pictures in X-band (needs a dish, a down-converter and a very fast radio)	风云三号 MPT：X 波段 MERSI 图像（需抛物面天线、下变频器和高速接收机）
 Fetching 	正在获取 
 Fewest hops	最少跳数
 Field Day: your class and ARRL / RAC section, e.g. 2B EMA	野外日：你的组别和 ARRL / RAC 分区，例如 2B EMA
