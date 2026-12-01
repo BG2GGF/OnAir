@@ -6532,7 +6532,9 @@ GK-2A UHRIT, X-band	GK-2A UHRIT，X 波段
 GMR-2 class (IsatPhone type)	GMR-2 类（IsatPhone 型）
 GMR-2 class carriers	GMR-2 类载波
 GNSS	GNSS
+GOES / Meteosat data collection platforms (DCS) on the 401.7 - 402.1 MHz uplink: river gauges, weather stations, tide gauges and buoys send a short report on their own 1.5 kHz channel at 100, 300 or 1200 bps (carrier phase modulation, NRZ or Manchester). Every carrier in the capture is followed and every bit rate and coding is tried; the BCH-protected 8-hex-digit platform address, the satellite channel, the level and the ASCII or pseudo-binary sensor data are shown, with a table of the platforms heard and a CSV log. Needs a radio that covers 401.7 - 402.1 MHz (0.5 Msps or more) and a UHF antenna	GOES / Meteosat 数据采集平台（DCS）上行链路位于 401.7–402.1 MHz：河流水位站、气象站、潮位站和浮标通过各自约 1.5 kHz 的信道发送简短报告，速率为 100、300 或 1200 bps，采用载波相位调制、NRZ 或 Manchester 编码。接收机跟踪采集范围内的每个载波，并尝试不同的比特率和编码；显示经 BCH 校验的 8 位十六进制平台地址、卫星信道、信号电平以及 ASCII 或伪二进制传感器数据，并提供已接收平台列表和 CSV 日志。需要覆盖 401.7–402.1 MHz 的接收机（采样率至少 0.5 Msps）及 UHF 天线。
 GOES CDA telemetry	GOES CDA 遥测
+GOES DCS: river gauges, weather stations and buoys reporting through the GOES and Meteosat satellites	GOES DCS：通过 GOES 和 Meteosat 卫星回传的河流水位站、气象站及浮标报告
 GOES GRB pictures, 1.7 GHz	GOES GRB 图像，1.7 GHz
 GOES GVAR (recordings)	GOES GVAR（录音）
 GOES GVAR on 1685.7 MHz: BPSK 2.11 Msym/s. The GOES-N satellites have been retired, so this mode opens recordings.	GOES GVAR，1685.7 MHz：BPSK 2.11 Msym/s。GOES-N 卫星已退役，因此此模式用于打开录音。
@@ -7318,9 +7320,11 @@ Meteor HRPT pictures, 1.7 GHz	Meteor HRPT 图像，1.7 GHz
 Meteor scatter, 144.140 MHz	流星余迹散射通信，144.140 MHz
 Meteosat / Himawari 402.22 MHz	Meteosat / Himawari 402.22 MHz
 Meteosat HRDCP 402.3 MHz	Meteosat HRDCP 402.3 MHz
+Meteosat HRDCP: high rate weather and hydrology platforms reporting through Meteosat	Meteosat HRDCP：通过 Meteosat 卫星回传的高速气象与水文平台数据
 Meteosat SEVIRI raw, 1.7 GHz	Meteosat SEVIRI 原始数据，1.7 GHz
 Meteosat and Himawari platforms: 402.0 to 402.435 MHz, centre 402.22 MHz.	Meteosat 和 Himawari 平台：402.0 至 402.435 MHz，中心 402.22 MHz。
 Meteosat high rate data collection platforms: a 2 s carrier, then the message at 1200 bit/s offset QPSK with a convolutional and a Reed-Solomon code and a CRC, on a 3 kHz assignment of 402.2 to 402.435 MHz. The 8-digit hex address names the platform.	Meteosat 高速率数据收集平台：2 s 载波，然后是 1200 bit/s 偏移 QPSK 消息，带卷积码、Reed-Solomon 码和 CRC，占用 402.2 至 402.435 MHz 中 3 kHz 指配。8 位十六进制地址标识平台。
+Meteosat high rate data collection platforms (HRDCP, EUMETSAT TD 16) on the 402.2 - 402.435 MHz regional band: a 2 s carrier, then the message at 1200 bit/s offset QPSK with a convolutional code (r = 1/2, K = 7), the CCSDS randomiser, Reed-Solomon (255,223) frames and a CRC-32. Every carrier in the capture is followed; the BCH-protected platform address, the channel, the sequence counter, alert or self-timed, the health bits and the platform data (ASCII, pseudo-binary or binary) are shown, with a table of the platforms heard and a CSV log. Needs a radio that covers 402.2 - 402.435 MHz (0.25 Msps or more) and a UHF antenna	Meteosat 高速数据采集平台（HRDCP，EUMETSAT TD 16）：工作于 402.2–402.435 MHz 区域频段，先发送 2 秒载波，随后以 1200 bit/s 偏移 QPSK 发送消息，采用卷积码（r = 1/2，K = 7）、CCSDS 扰码、Reed-Solomon（255,223）帧和 CRC-32。接收机跟踪采集范围内的每个载波；显示经 BCH 校验的平台地址、信道、序列计数器、告警或定时发送类型、健康状态位及平台数据（ASCII、伪二进制或二进制），并提供已接收平台列表和 CSV 日志。需要覆盖 402.2–402.435 MHz 的接收机（采样率至少 0.25 Msps）及 UHF 天线。
 Method	方法
 Mexico	墨西哥
 Microwave beacons, 10 GHz	微波信标，10 GHz
