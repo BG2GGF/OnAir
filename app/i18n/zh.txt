@@ -635,6 +635,22 @@ Drones, 2.4 / 5.8 GHz	无人机，2.4 / 5.8 GHz
 Elsewhere	其他地区
 Europe	欧洲
 FM radio	FM 广播
+Band scan	频段扫描
+Surveys an FM range for carriers, then listens to each one and reads its name. About two minutes for 87 - 108 MHz.	扫描指定的 FM 频率范围以查找载波，然后逐个收听并读取电台名称。扫描 87–108 MHz 约需两分钟。
+full RDS	完整 RDS
+Stay on each station until its whole name (also a scrolling one), the radio text and the PI code are in,\nup to 12 s per station instead of about 2 s (30 s while a scrolling name has not come round). A scan of a busy band then takes several minutes.	持续停留在每个电台，直到接收到完整的电台名称（包括滚动名称）、广播文本和 PI 码。每个电台最多等待 12 秒，而不是约 2 秒；如果滚动名称尚未完整循环，最多等待 30 秒。频率繁忙时，扫描可能需要数分钟。
+Scan FM band	扫描 FM 频段
+surveying the band, step %d of %d	正在扫描频段：第 %d 步，共 %d 步
+checking %.1f MHz (%d of %d)	正在检查 %.1f MHz（第 %d 个候选频点，共 %d 个）
+Radio text	广播文本
+no scan yet	尚未扫描
+%.1f MHz: co-channel interference, two stations alternate: %s	%.1f MHz：同频干扰，两个电台交替出现：%s
+%.1f MHz sits %.0f kHz from a station %.0f dB stronger: expect splatter and poor RDS.	%.1f MHz：距离附近电台 %.0f kHz，该电台强 %.0f dB；预计会出现邻道串扰，RDS 接收效果较差。
+Best heading %.0f deg, %.1f dB over the average, lobe about %.0f deg wide.	最佳方位角 %.0f°，比平均电平高 %.1f dB，主瓣宽度约 %.0f°。
+%zu readings; need 4 headings that go around the compass.	已记录 %zu 个读数；至少需要 4 个环绕完整方位的测量点。
+Save results: CSV, JSON, ADIF logbook (ham modes), KML, GPX or GeoJSON (anything with positions)	保存结果：CSV、JSON、ADIF 日志（业余无线电模式）、KML、GPX 或 GeoJSON（适用于包含位置信息的数据）
+Save results...	保存结果...
+saved 	已保存：
 Files: audio and IQ	音频与 IQ 录制文件
 Fill under the line	填充曲线下方
 Find "SDRplay API Service" and press Start (or Restart).	找到“SDRplay API Service”，点击启动（或重新启动）。
@@ -12247,19 +12263,3 @@ RadioReference...	RadioReference...
 Save the list from radioreferenceuk.co.uk as a CSV file, then load it here.	Save the list from radioreferenceuk.co.uk as a CSV file, then load it here.
 User name	User name
 ZIP code	ZIP code
-Band scan	频段扫描
-Surveys an FM range for carriers, then listens to each one and reads its name. About two minutes for 87 - 108 MHz.	扫描指定的 FM 频率范围以查找载波，然后逐个收听并读取电台名称。扫描 87–108 MHz 约需两分钟。
-full RDS	完整 RDS
-Stay on each station until its whole name (also a scrolling one), the radio text and the PI code are in,\nup to 12 s per station instead of about 2 s (30 s while a scrolling name has not come round). A scan of a busy band then takes several minutes.	持续停留在每个电台，直到接收到完整的电台名称（包括滚动名称）、广播文本和 PI 码。每个电台最多等待 12 秒，而不是约 2 秒；如果滚动名称尚未完整循环，最多等待 30 秒。频率繁忙时，扫描可能需要数分钟。
-Scan FM band	扫描 FM 频段
-surveying the band, step %d of %d	正在扫描频段：第 %d 步，共 %d 步
-checking %.1f MHz (%d of %d)	正在检查 %.1f MHz（第 %d 个候选频点，共 %d 个）
-Radio text	广播文本
-no scan yet	尚未扫描
-%.1f MHz: co-channel interference, two stations alternate: %s	%.1f MHz：同频干扰，两个电台交替出现：%s
-%.1f MHz sits %.0f kHz from a station %.0f dB stronger: expect splatter and poor RDS.	%.1f MHz：距离附近电台 %.0f kHz，该电台强 %.0f dB；预计会出现邻道串扰，RDS 接收效果较差。
-Best heading %.0f deg, %.1f dB over the average, lobe about %.0f deg wide.	最佳方位角 %.0f°，比平均电平高 %.1f dB，主瓣宽度约 %.0f°。
-%zu readings; need 4 headings that go around the compass.	已记录 %zu 个读数；至少需要 4 个环绕完整方位的测量点。
-Save results: CSV, JSON, ADIF logbook (ham modes), KML, GPX or GeoJSON (anything with positions)	保存结果：CSV、JSON、ADIF 日志（业余无线电模式）、KML、GPX 或 GeoJSON（适用于包含位置信息的数据）
-Save results...	保存结果...
-saved 	已保存：
