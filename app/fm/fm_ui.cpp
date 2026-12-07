@@ -841,7 +841,7 @@ void fmScanTab(App& a) {
             char pi[8] = ""; if (r.pi) snprintf(pi, sizeof pi, "%04X", r.pi);
             t.add({now, resexp::num(r.mhz * 1e6, 0), "FM", r.name, r.pty, resexp::num(r.snr, 0), r.stereo ? "stereo" : "mono", r.rds ? "yes" : "no", pi, r.rt, r.psText});
         }
-        resexp::saveButton(t, "fm", note, "svfm");
+        resexp::saveButton(t, "fm", note, "svfm", true);
         if (!note.empty()) { ImGui::SameLine(); ImGui::TextDisabled("%s", note.c_str()); }
     }
     if (ImGui::BeginTable("fmscan", 8, ImGuiTableFlags_RowBg | ImGuiTableFlags_BordersInnerH | ImGuiTableFlags_SizingStretchProp)) {
