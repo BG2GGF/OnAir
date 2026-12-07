@@ -508,16 +508,18 @@ void receiver(App& a) {
         else
             state += ", " + std::to_string(t.blocksBad) + " " + tr("unknown packets");
     }
+    auto oneDecimal = [](double value) { char b[32]; std::snprintf(b, sizeof b, "%.1f", value); return std::string(b); };
+    auto threeDecimal = [](double value) { char b[32]; std::snprintf(b, sizeof b, "%.3f", value); return std::string(b); };
     kv(N_("state"), state);
     kv(N_("bursts"), std::to_string(t.bursts) + " " + tr("bursts detected") + ", " +
        std::to_string(t.blocksOk) + " " + tr("decoded packets") + ", " +
        std::to_string(t.blocksBad) + " " + tr("unknown packets"));
-    kv(N_("last packet"), fixed1(t.snrDb) + " dB " + tr("over the noise"));
-    kv(N_("noise floor"), fixed1(t.noiseDb) + " dBFS " + tr("per bin"));
-    if (t.centerHz > 0) kv(N_("band"), fixed3((t.centerHz - t.inputRate / 2) / 1e6) + " " +
-                           tr("to") + " " + fixed3((t.centerHz + t.inputRate / 2) / 1e6) + " MHz");
-    kv(N_("input"), fixed3(t.inputRate / 1e6) + " Msps, " + fixed1(t.levelDb) + " dBFS");
-    kv(N_("signal time"), fixed1(t.timeSec) + " s");
+    kv(N_("last packet"), oneDecimal(t.snrDb) + " dB " + tr("over the noise"));
+    kv(N_("noise floor"), oneDecimal(t.noiseDb) + " dBFS " + tr("per bin"));
+    if (t.centerHz > 0) kv(N_("band"), threeDecimal((t.centerHz - t.inputRate / 2) / 1e6) + " " +
+                           tr("to") + " " + threeDecimal((t.centerHz + t.inputRate / 2) / 1e6) + " MHz");
+    kv(N_("input"), threeDecimal(t.inputRate / 1e6) + " Msps, " + oneDecimal(t.levelDb) + " dBFS");
+    kv(N_("signal time"), oneDecimal(t.timeSec) + " s");
 }
 
 void status(App& a) {
