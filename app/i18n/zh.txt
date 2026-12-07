@@ -9,17 +9,21 @@
 Are you sure? This clears all previous data and cannot be undone.	确定吗？这将清除所有先前的数据，且无法撤销。
 Audio file	音频文件
 Audio input	音频输入
+band	频段
 Baud	波特率
 Browse…	浏览…
+bursts detected	已检测突发数
 Carrier tune	载波调谐
 Clear all	全部清除
 Clears all previous data: the decoded lists of every mode (aircraft, ships, messages, pictures and so on), on every open receiver. The saved copy on disk is emptied too.	清除所有先前的数据：每个已打开接收机上所有模式的解码列表（飞机、船舶、消息、图片等）。磁盘上的已保存副本也会被清空。
 Comment	备注
 CQ	CQ
 DATV (DVB-S/S2 file)	DATV（DVB-S/S2 文件）
+decoded packets	已解码数据包数
 Default input	默认输入
 Destination	目的地
 Device ID	设备 ID
+devices	设备数
 Dial frequency the decoder should assume (the sound card is not tuned)	解码器应假定的刻度频率（声卡不会调谐）
 DVB standard	DVB 标准
 File	文件
@@ -41,6 +45,7 @@ Mic level	麦克风电平
 Microphone	麦克风
 Mode	模式
 Path	路径
+per bin	每个频点
 QO-100 path	QO-100 路径
 Radio ID	无线电 ID
 Report	报告
@@ -50,6 +55,7 @@ Send analog NFM of the audio instead of the digital test pattern	发送音频的
 Send analog NFM of the microphone or a file instead of the test scene	发送麦克风或文件的模拟 NFM，而不是测试场景
 Shift	频移
 Sideband	边带
+Sigfox messages	Sigfox 消息数
 Silence	静音
 sound card	声卡
 SSB (microphone)	SSB（麦克风）
@@ -61,6 +67,7 @@ The microphone starts only when you press START TRANSMITTING.	只有按下“开
 this mode has no transmit generator	此模式没有发射发生器
 This vocoder cannot encode: OnAir SDR loads mbelib for decode only (AMBE/IMBE). Destination ID / talkgroup / colour code still go on the air; voice bits are the test pattern. A 1 kHz tone, silence or a WAV/MP3 can be sent as analog NFM instead.	此声码器无法编码：OnAir SDR 仅加载 mbelib 用于解码 (AMBE/IMBE）。目的地 ID / 通话组 / 色码仍会发送；语音比特为测试图案。也可改为以模拟 NFM 发送 1 kHz 音调、静音或 WAV/MP3。
 To	收件人
+unknown packets	未知数据包数
 USB audio	USB 音频
 View	视图
 Help	帮助
