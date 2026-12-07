@@ -475,31 +475,14 @@ void list(App& a) {
 void receiver(App& a) {
     if (!live(a)) { ImGui::TextDisabled("%s", a.engine.running() ? "starting" : "stopped"); return; }
     const dect2::IsmTelemetry& t = a.rx.ism;
-    auto kv = [&](const char* k, const std::string& value) {
-        ImGui::TextDisabled("%s", tr(k)); kvColumn(130 * gUi);
-        ImGui::PushFont(a.mono, 0); ImGui::PushTextWrapPos(0); ImGui::TextUnformatted(value.c_str()); ImGui::PopTextWrapPos(); ImGui::PopFont();
-    };
-    std::string state;
-    if (t.state == 0) {
-        state = tr("waiting for samples");
-    } else {
-        state = std::to_string(t.devices.size()) + " " + tr("devices") + ", " +
-                std::to_string(t.blocksOk) + " " + tr("packets");
-        if (t.sigfox.active && t.sigfox.frames)
-            state += ", " + std::to_string(t.sigfox.messages.size()) + " " + tr("Sigfox messages");
-        else
-            state += ", " + std::to_string(t.blocksBad) + " " + tr("unknown packets");
-    }
-    kv(N_("state"), state);
-    kv(N_("bursts"), std::to_string(t.bursts) + " " + tr("bursts detected") + ", " +
-       std::to_string(t.blocksOk) + " " + tr("decoded packets") + ", " +
-       std::to_string(t.blocksBad) + " " + tr("unknown packets"));
-    kv(N_("last packet"), fixed1(t.snrDb) + " dB " + tr("over the noise"));
-    kv(N_("noise floor"), fixed1(t.noiseDb) + " dBFS " + tr("per bin"));
-    if (t.centerHz > 0) kv(N_("band"), fixed3((t.centerHz - t.inputRate / 2) / 1e6) + " " +
-                           tr("to") + " " + fixed3((t.centerHz + t.inputRate / 2) / 1e6) + " MHz");
-    kv(N_("input"), fixed3(t.inputRate / 1e6) + " Msps, " + fixed1(t.levelDb) + " dBFS");
-    kv(N_("signal time"), fixed1(t.timeSec) + " s");
+    auto kv = [&](const char* k, const char* fmt, auto... v) { ImGui::TextDisabled("%s", k); kvColumn(130 * gUi); ImGui::PushFont(a.mono, 0); ImGui::PushTextWrapPos(0); ImGui::Text(fmt, v...); ImGui::PopTextWrapPos(); ImGui::PopFont(); };
+    kv("state", "%s", dect2::ismSummary(t).c_str());
+    kv("bursts", "%llu detected, %llu decoded packets, %llu unknown", (unsigned long long)t.bursts, (unsigned long long)t.blocksOk, (unsigned long long)t.blocksBad);
+    kv("last packet", "%.1f dB over the noise", t.snrDb);
+    kv("noise floor", "%.1f dBFS per bin", t.noiseDb);
+    if (t.centerHz > 0) kv("band", "%.3f to %.3f MHz", (t.centerHz - t.inputRate / 2) / 1e6, (t.centerHz + t.inputRate / 2) / 1e6);
+    kv("input", "%.3f Msps, %.1f dBFS", t.inputRate / 1e6, t.levelDb);
+    kv("signal time", "%.1f s", t.timeSec);
 }
 
 void status(App& a) {

@@ -3712,13 +3712,3 @@ type a page number	输入页码
 udp	udp
 Join the Discord to get access to built codecs	加入 Discord 获取已编译好的编解码器
 Opens the OnAir Discord in your browser. OnAir itself never downloads or includes a codec.	在浏览器中打开 OnAir 的 Discord。OnAir 本身从不下载或包含编解码器。
-band	频段
-bursts	突发
-bursts detected	次突发已检测
-decoded packets	个数据包已解码
-devices	台设备
-noise floor	噪声底
-per bin	每个频率单元
-Sigfox messages	条 Sigfox 消息
-unknown packets	个未知数据包
-waiting for samples	等待采样数据
