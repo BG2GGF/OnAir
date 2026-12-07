@@ -45,6 +45,17 @@ using dect2::X40Plot;
 using dect2::X40Row;
 using dect2::X40Telemetry;
 
+// Apply the one numeric placeholder without treating translated text as a printf format.
+std::string x40FormatFloat0(const char* pattern, double value) {
+    char number[32];
+    std::snprintf(number, sizeof number, "%.0f", value);
+    std::string result = pattern ? pattern : "";
+    const std::string placeholder = "%.0f";
+    const size_t pos = result.find(placeholder);
+    if (pos != std::string::npos) result.replace(pos, placeholder.size(), number);
+    return result;
+}
+
 // The one plot helper of the measurement tools: every X40Plot (noise floor per band, Allan deviation, phase noise) is drawn here from the same data,
 // with the axis labels and units it carries, log axes if it asks, and the accent colour (several series fade by their order).
 void x40PlotDraw(const X40Plot& p, int id) {
@@ -196,10 +207,12 @@ template <int V> void tab(App& a) {
             if (std::strcmp(mod, "PWM (pulse width, fixed bit period)") == 0) translated = tr("PWM (pulse width, fixed bit period)");
             else if (std::strcmp(mod, "PPM (pulse position, the gap is the bit)") == 0) translated = tr("PPM (pulse position, the gap is the bit)");
             if (std::sscanf(mod, "Manchester (half-bit %f us)", &halfBit) == 1) {
-                std::snprintf(translatedMod, sizeof translatedMod, tr("Manchester (half-bit %.0f us)"), halfBit);
+                const std::string label = x40FormatFloat0(tr("Manchester (half-bit %.0f us)"), halfBit);
+                std::snprintf(translatedMod, sizeof translatedMod, "%s", label.c_str());
                 translated = translatedMod;
             } else if (std::sscanf(mod, "PCM / NRZ-like (unit %f us)", &unit) == 1) {
-                std::snprintf(translatedMod, sizeof translatedMod, tr("PCM / NRZ-like (unit %.0f us)"), unit);
+                const std::string label = x40FormatFloat0(tr("PCM / NRZ-like (unit %.0f us)"), unit);
+                std::snprintf(translatedMod, sizeof translatedMod, "%s", label.c_str());
                 translated = translatedMod;
             }
             ImGui::Text(tr("%s, %d bits: %s, repeated %d time(s)"), translated, bits, data, repeats);
