@@ -181,7 +181,31 @@ template <int V> void tab(App& a) {
     if (!live<V>(a)) { ImGui::TextDisabled("%s", tr(a.engine.running() ? "starting" : "stopped")); return; }
     if constexpr (V == dect2::x40::VlfMsk) vlfNotify(a.rx.x40);
     const X40Telemetry& t = a.rx.x40;
-    ImGui::PushFont(a.mono, 0); ImGui::TextUnformatted(t.headline.c_str()); ImGui::PopFont();
+    ImGui::PushFont(a.mono, 0);
+    if constexpr (V == dect2::x40::OokPulse) {
+        int seen = 0, bits = 0, repeats = 0;
+        float halfBit = 0, unit = 0;
+        char mod[96] = {}, data[160] = {};
+        char translatedMod[128] = {};
+        if (t.headline == "waiting for data") ImGui::TextUnformatted(tr("waiting for data"));
+        else if (t.headline == "no OOK frame yet") ImGui::TextUnformatted(tr("no OOK frame yet"));
+        else if (std::sscanf(t.headline.c_str(), "%d frames seen, none with a recognised pattern yet", &seen) == 1)
+            ImGui::Text(tr("%d frames seen, none with a recognised pattern yet"), seen);
+        else if (std::sscanf(t.headline.c_str(), "%95[^,], %d bits: %159[^,], repeated %d time(s)", mod, &bits, data, &repeats) == 4) {
+            const char* translated = mod[0] ? mod : ""; 
+            if (std::strcmp(mod, "PWM (pulse width, fixed bit period)") == 0) translated = tr("PWM (pulse width, fixed bit period)");
+            else if (std::strcmp(mod, "PPM (pulse position, the gap is the bit)") == 0) translated = tr("PPM (pulse position, the gap is the bit)");
+            if (std::sscanf(mod, "Manchester (half-bit %f us)", &halfBit) == 1) {
+                std::snprintf(translatedMod, sizeof translatedMod, tr("Manchester (half-bit %.0f us)"), halfBit);
+                translated = translatedMod;
+            } else if (std::sscanf(mod, "PCM / NRZ-like (unit %f us)", &unit) == 1) {
+                std::snprintf(translatedMod, sizeof translatedMod, tr("PCM / NRZ-like (unit %.0f us)"), unit);
+                translated = translatedMod;
+            }
+            ImGui::Text(tr("%s, %d bits: %s, repeated %d time(s)"), translated, bits, data, repeats);
+        } else ImGui::TextUnformatted(t.headline.c_str());
+    } else ImGui::TextUnformatted(t.headline.c_str());
+    ImGui::PopFont();
     if constexpr (V == dect2::x40::Evm) evmPanel(t);
     if constexpr (V == dect2::x40::OokPulse) {
         static OokScatterState scatter;
