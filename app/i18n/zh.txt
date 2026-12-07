@@ -12260,3 +12260,6 @@ no scan yet	尚未扫描
 %.1f MHz sits %.0f kHz from a station %.0f dB stronger: expect splatter and poor RDS.	%.1f MHz：距离附近电台 %.0f kHz，该电台强 %.0f dB；预计会出现邻道串扰，RDS 接收效果较差。
 Best heading %.0f deg, %.1f dB over the average, lobe about %.0f deg wide.	最佳方位角 %.0f°，比平均电平高 %.1f dB，主瓣宽度约 %.0f°。
 %zu readings; need 4 headings that go around the compass.	已记录 %zu 个读数；至少需要 4 个环绕完整方位的测量点。
+Save results: CSV, JSON, ADIF logbook (ham modes), KML, GPX or GeoJSON (anything with positions)	保存结果：CSV、JSON、ADIF 日志（业余无线电模式）、KML、GPX 或 GeoJSON（适用于包含位置信息的数据）
+Save results...	保存结果...
+saved 	已保存：
