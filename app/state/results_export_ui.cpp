@@ -19,8 +19,7 @@ bool saveButton(const Table& t, const char* kind, std::string& note, const char*
     static const Fmt order[] = {Fmt::Csv, Fmt::Json, Fmt::Adif, Fmt::Kml, Fmt::Gpx, Fmt::GeoJson};
     clips::tableLog().observe(kind, t, (double)std::time(nullptr));   // radio clips: remembers what the table showed (rate limited inside)
     ImGui::PushID(id);
-    const char* tip = "Save results: CSV, JSON, ADIF logbook (ham modes), KML, GPX or GeoJSON (anything with positions)";
-    bool hit = iconFlat(Ic::Save, localize ? tr(tip) : tip);
+    bool hit = iconFlat(Ic::Save, localize ? tr("Save results: CSV, JSON, ADIF logbook (ham modes), KML, GPX or GeoJSON (anything with positions)") : "Save results: CSV, JSON, ADIF logbook (ham modes), KML, GPX or GeoJSON (anything with positions)");
     const char* saveLabel = localize ? tr("Save results...") : "Save results...";
     sameLineIf(ImGui::CalcTextSize(saveLabel).x + 12 * gUi, -1.f);   // wraps in a narrow pane (the Simple views)
     if (ImGui::SmallButton(saveLabel)) hit = true;
